@@ -32,7 +32,7 @@ header.scrolled{background:rgba(8,9,11,.92);backdrop-filter:blur(8px);border-bot
 .head-tel b{color:var(--red)}
 
 /* ---------- hero ---------- */
-.hero{position:relative;min-height:100svh;display:flex;flex-direction:column;justify-content:flex-end;overflow:hidden}
+.hero{position:relative;min-height:100svh;display:flex;flex-direction:column;justify-content:flex-end;overflow:hidden;padding-top:118px}
 .hero-img{position:absolute;inset:0;background:url('img/hero.jpg') center 62%/cover no-repeat;transform:scale(1.12);
   filter:brightness(.82) contrast(1.06) saturate(.92);animation:heroZoom 2.4s cubic-bezier(.19,1,.22,1) forwards}
 @keyframes heroZoom{to{transform:scale(1.02)}}
@@ -155,6 +155,8 @@ footer{border-top:1px solid var(--line);padding:26px var(--pad);display:flex;fle
   .contact-in{grid-template-columns:1fr;gap:32px}
   section{padding:64px var(--pad)}
   .head-tel{font-size:12px;padding:8px 11px}
+  .hero{padding-top:106px}
+  .hero-badge{font-size:10px;letter-spacing:.17em;padding:7px 12px;max-width:100%}
   .logo{font-size:17px}
   .logo small{font-size:8.5px;letter-spacing:.26em}
   .car img{height:230px}
